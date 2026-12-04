@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://github.com/alvaroburns/alvaroburns.github.io/blob/main/logo.png" width="120">
+  <img src="/main/logo.png" width="120">
   <h1>Álvaro Burns</h1>
   <p>Stream</p>
   <p>
